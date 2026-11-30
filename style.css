@@ -1167,3 +1167,4 @@ a.pg:hover { color: var(--ink); transform: translateY(-2px); box-shadow: 0 10px 
 .course-card:has(.cc-no.is-range) { grid-template-columns: auto minmax(0, 1fr); }
 .toc-head:has(.toc-no.is-range) { grid-template-columns: 3.2rem minmax(0, 1fr); }
 .toc-no.is-range { white-space: nowrap; }
+.wf-head .wf-logo { justify-self: start; }
