@@ -1068,3 +1068,24 @@ a.pg:hover { color: var(--ink); transform: translateY(-2px); box-shadow: 0 10px 
 .wf-feat > b { margin: 0; }
 .wf-wrap .wf-sec.wf-foot { background: var(--wf-box); }
 .is-gray .wf-icon { background: #fff; }
+
+/* ---------- ワイヤーフレームの直し方（06） ---------- */
+.mw { --mw-ink: #222; --mw-mid: #717171; --mw-line: #c8c8c8;
+  width: 220px; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 24px 20px; background: #fff; border: 1px solid var(--mw-line); color: var(--mw-ink); font-family: var(--sans); text-align: center; line-height: 1.5; }
+.mw-h { font-size: 1.05rem; }
+.mw-s { font-size: .82rem; }
+.mw-t { font-size: .68rem; color: var(--mw-mid); }
+.mw.is-flat .mw-h, .mw.is-flat .mw-s, .mw.is-flat .mw-t { font-size: .78rem; font-weight: 500; color: var(--mw-ink); }
+.mw-l { display: block; width: 100%; height: 7px; border-radius: 4px; background: var(--mw-line); }
+.mw.is-even, .mw.is-group { gap: 12px; }
+.mw.is-group { gap: 4px; }
+.mw.is-group .mw-l { margin-bottom: 28px; }
+.mw.is-group .mw-l:last-child { margin-bottom: 0; }
+.mw-q { width: 100%; padding: 8px 0; border-bottom: 1px solid var(--mw-ink); font-size: .66rem; text-align: left; }
+.mw.is-tight { padding-inline: 2px; }
+.mw.is-side { padding-inline: 20px; }
+.mw.is-btn { gap: 16px; }
+.mw-b { display: block; width: 100%; padding: 14px 0; background: var(--mw-mid); color: #fff; font-size: .78rem; font-weight: 700; }
+.mw-b.is-small { width: auto; padding: 2px 8px; font-size: .6rem; }
+.memo.is-check li { position: relative; padding-left: 30px; }
+.memo.is-check li::before { content: ""; position: absolute; left: 2px; top: 50%; width: 16px; height: 16px; border: 2px solid var(--accent); border-radius: 4px; transform: translateY(-50%); }
