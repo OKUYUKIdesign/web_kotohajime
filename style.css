@@ -1089,3 +1089,14 @@ a.pg:hover { color: var(--ink); transform: translateY(-2px); box-shadow: 0 10px 
 .mw-b.is-small { width: auto; padding: 2px 8px; font-size: .6rem; }
 .memo.is-check li { position: relative; padding-left: 30px; }
 .memo.is-check li::before { content: ""; position: absolute; left: 2px; top: 50%; width: 16px; height: 16px; border: 2px solid var(--accent); border-radius: 4px; transform: translateY(-50%); }
+.mw.is-heads { gap: 6px; }
+.mw.is-heads .mw-l { margin-bottom: 14px; }
+.mw.is-heads .mw-l:last-child { margin-bottom: 0; }
+.mw.is-screen { position: relative; height: 300px; justify-content: flex-start; gap: 12px; padding: 0 0 0; overflow: hidden; }
+.mw.is-screen > :not(.mw-photo):not(.mw-floor):not(.mw-next) { width: calc(100% - 40px); }
+.mw.is-screen .mw-h { font-size: .9rem; }
+.mw-photo { position: relative; display: block; width: 100%; height: 120px; background: #d9d9d9; }
+.mw-photo::before, .mw-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top right, transparent calc(50% - .5px), #bcbcbc calc(50% - .5px), #bcbcbc calc(50% + .5px), transparent calc(50% + .5px)); }
+.mw-photo::after { transform: scaleX(-1); }
+.mw-floor { position: absolute; left: 0; right: 0; bottom: 0; height: 56px; background: #fff; border-top: 4px solid var(--mw-ink); }
+.mw-next { position: absolute; left: 0; right: 0; bottom: -18px; height: 64px; padding-top: 14px; background: #ededed; }

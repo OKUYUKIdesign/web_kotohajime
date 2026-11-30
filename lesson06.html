@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <title>LP制作② ワイヤーフレーム｜WEBデザインことはじめ</title>
-<meta name="description" content="文字の大きさの差、余白でまとまりを分ける、左右の余白、ボタンの大きさ、見直し。ワイヤーフレームを完成させる">
+<meta name="description" content="文字の大きさの差、見出しの言葉、余白、左右の余白、ボタンの大きさと言葉、続きがあると気づかせる、見直し">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap">
@@ -44,11 +44,14 @@
         <a class="toc-head" href="lesson06.html" aria-current="page"><span class="toc-no">06</span><span class="toc-title">LP制作② ワイヤーフレーム</span></a>
         <ul class="toc-parts">
           <li><a href="#size"><span class="n">1</span><span>文字の大きさ</span></a></li>
-          <li><a href="#space"><span class="n">2</span><span>余白</span></a></li>
-          <li><a href="#side"><span class="n">3</span><span>左右の余白</span></a></li>
-          <li><a href="#tap"><span class="n">4</span><span>ボタン</span></a></li>
-          <li><a href="#check"><span class="n">5</span><span>見直し</span></a></li>
-          <li><a href="#make"><span class="n">6</span><span>完成させる</span></a></li>
+          <li><a href="#words"><span class="n">2</span><span>見出しの言葉</span></a></li>
+          <li><a href="#space"><span class="n">3</span><span>余白</span></a></li>
+          <li><a href="#side"><span class="n">4</span><span>左右の余白</span></a></li>
+          <li><a href="#tap"><span class="n">5</span><span>ボタン</span></a></li>
+          <li><a href="#label"><span class="n">6</span><span>ボタンの言葉</span></a></li>
+          <li><a href="#more"><span class="n">7</span><span>続き</span></a></li>
+          <li><a href="#check"><span class="n">8</span><span>見直し</span></a></li>
+          <li><a href="#make"><span class="n">9</span><span>完成させる</span></a></li>
         </ul>
       </div>
       <div class="toc-item is-soon"><span class="toc-head"><span class="toc-no">07</span><span class="toc-title">LP制作③ デザイン</span></span></div>
@@ -91,12 +94,43 @@
         </div>
         <figcaption>見出し・小見出し・本文の3段階に分けると、読む順番がわかります。</figcaption>
       </figure>
+
+      <figure class="fig">
+        <p class="ref-k">幅375pxでの目安</p>
+        <dl class="spec">
+          <div><dt>見出し</dt><dd>22〜24 px</dd></div>
+          <div><dt>小見出し</dt><dd>16〜18 px</dd></div>
+          <div><dt>本文</dt><dd>14〜16 px</dd></div>
+        </dl>
+      </figure>
+    </section>
+
+    <!-- ===== 見出しの言葉 ===== -->
+    <section class="part" id="words">
+      <p class="part-label">見出しの言葉</p>
+      <h2 class="msg">見出しだけで内容が伝わるようにする</h2>
+      <p class="say">Webの文章は、1文字ずつ読まれるより拾い読みされることのほうが多いです。</p>
+
+      <figure class="fig">
+        <div class="pair" aria-hidden="true">
+          <div class="pair-cell">
+            <div class="mw is-heads"><b class="mw-s">特長</b><i class="mw-l"></i><b class="mw-s">生徒の声</b><i class="mw-l"></i><b class="mw-s">料金</b><i class="mw-l"></i></div>
+            <span class="cap">何の話かだけ</span>
+          </div>
+          <div class="pair-cell">
+            <div class="mw is-heads"><b class="mw-s">少人数だから質問しやすい</b><i class="mw-l"></i><b class="mw-s">はじめてでもゲームが作れた</b><i class="mw-l"></i><b class="mw-s">体験は60分・無料</b><i class="mw-l"></i></div>
+            <span class="cap is-after">中身まで伝わる</span>
+          </div>
+        </div>
+        <figcaption>見出しを読むだけで、そのブロックで伝えたいことがわかる言葉にします。</figcaption>
+      </figure>
     </section>
 
     <!-- ===== 余白 ===== -->
     <section class="part" id="space">
       <p class="part-label">余白</p>
       <h2 class="msg">余白でまとまりを分ける</h2>
+      <p class="say">余白は 8・16・24・32 px のように8の倍数で決めると、そろえやすくなります。</p>
 
       <figure class="fig">
         <div class="pair" aria-hidden="true">
@@ -129,7 +163,7 @@
             <span class="cap is-after">左右に余白</span>
           </div>
         </div>
-        <figcaption>上から下まで、左右の余白は同じ幅にそろえます。</figcaption>
+        <figcaption>左右の余白は16〜24pxが目安です。上から下まで同じ幅にそろえます。</figcaption>
       </figure>
     </section>
 
@@ -153,6 +187,46 @@
       </figure>
     </section>
 
+    <!-- ===== ボタンの言葉 ===== -->
+    <section class="part" id="label">
+      <p class="part-label">ボタンの言葉</p>
+      <h2 class="msg">押したあとに起きることをボタンに書く</h2>
+
+      <figure class="fig">
+        <div class="pair" aria-hidden="true">
+          <div class="pair-cell">
+            <div class="mw is-btn"><b class="mw-h">まずは無料体験へ</b><span class="mw-b">こちら</span></div>
+            <span class="cap">こちら</span>
+          </div>
+          <div class="pair-cell">
+            <div class="mw is-btn"><b class="mw-h">まずは無料体験へ</b><span class="mw-b">無料体験に申し込む</span></div>
+            <span class="cap is-after">無料体験に申し込む</span>
+          </div>
+        </div>
+        <figcaption>「こちら」「送信」より、押すと何ができるかがわかる言葉にします。</figcaption>
+      </figure>
+    </section>
+
+    <!-- ===== 続き ===== -->
+    <section class="part" id="more">
+      <p class="part-label">続き</p>
+      <h2 class="msg">下に続きがあると気づかせる</h2>
+
+      <figure class="fig">
+        <div class="pair" aria-hidden="true">
+          <div class="pair-cell">
+            <div class="mw is-screen"><i class="mw-photo"></i><b class="mw-h">はじめてのプログラミング</b><span class="mw-b">無料体験に申し込む</span><i class="mw-floor"></i></div>
+            <span class="cap">ここで終わりに見える</span>
+          </div>
+          <div class="pair-cell">
+            <div class="mw is-screen"><i class="mw-photo"></i><b class="mw-h">はじめてのプログラミング</b><span class="mw-b">無料体験に申し込む</span><div class="mw-next"><b class="mw-s">こんなことで迷っていませんか</b></div></div>
+            <span class="cap is-after">次のブロックが少し見える</span>
+          </div>
+        </div>
+        <figcaption>ファーストビューの下で次のブロックが少し見えると、続きを読もうと思えます。</figcaption>
+      </figure>
+    </section>
+
     <!-- ===== 見直し ===== -->
     <section class="part" id="check">
       <p class="part-label">見直し</p>
@@ -163,6 +237,9 @@
           <li>ファーストビューで何のページかわかる</li>
           <li>申し込みボタンが途中と最後にある</li>
           <li>悩みと特長がつながっている</li>
+          <li>見出しだけで内容がわかる</li>
+          <li>ボタンの言葉で押したあとに起きることがわかる</li>
+          <li>余白が8の倍数でそろっている</li>
           <li>材料の情報がぬけていない</li>
           <li>白・黒・グレーだけで作っている</li>
         </ul>
