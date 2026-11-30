@@ -1156,3 +1156,14 @@ a.pg:hover { color: var(--ink); transform: translateY(-2px); box-shadow: 0 10px 
 .dz-stack i.is-line { height: 7px; border-radius: 4px; background: #d6d1c4; }
 .dz-stack b { font-size: .8rem; color: #0f766e; line-height: 1.5; }
 .dz.is-pale .dz-h, .dz.is-pale .dz-p { color: #a8a296; }
+
+/* ---------- LP制作（05–08）の章の区切り ---------- */
+.cc-no.is-range { width: auto; padding: 0 10px; font-size: .9rem; white-space: nowrap; }
+.chap { display: flex; align-items: center; gap: 16px; padding-top: 120px; margin-bottom: -8px; color: var(--accent-text); font-family: var(--round); font-weight: 700; font-size: var(--fs-sm); letter-spacing: .08em; scroll-margin-top: 24px; }
+.chap::after { content: ""; flex: 1; height: 2px; background: var(--rule); }
+.chap + .part { padding-top: 32px; }
+.chap:first-of-type { padding-top: 56px; }
+@media (max-width: 720px) { .chap { padding-top: 88px; } .chap:first-of-type { padding-top: 40px; } }
+.course-card:has(.cc-no.is-range) { grid-template-columns: auto minmax(0, 1fr); }
+.toc-head:has(.toc-no.is-range) { grid-template-columns: 3.2rem minmax(0, 1fr); }
+.toc-no.is-range { white-space: nowrap; }
